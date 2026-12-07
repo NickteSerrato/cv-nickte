@@ -1,0 +1,9 @@
+CV ROSA — VERIFICACIÓN
+
+Cinco páginas principales y documento de planificación.
+Enlaces, recursos locales y anclas comprobados sin destinos ausentes.
+Un título principal por página, menú con página actual y textos alternativos.
+Fotografía pendiente por solicitud de la titular; el paquete no incluye su fotografía personal. SVG del portafolio: ilustraciones propias recoloreadas.
+Portada comprobada visualmente en escritorio y a un ancho de 390 px.
+CSS adaptable con navegación superior y una columna hasta 760 px.
+Datos académicos y experiencia basados en el CV proporcionado; revisar vigencia del semestre.
